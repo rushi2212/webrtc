@@ -1,0 +1,40 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Krona+One&family=Space+Grotesk:wght@400;500;600;700&display=swap");
+
+:root {
+  --bg-deep: #07060b;
+  --bg-mid: #141026;
+  --bg-bright: #1b1440;
+  --neon-pink: #ff4fd8;
+  --neon-blue: #53f0ff;
+  --neon-green: #86ff8c;
+  --glass: rgba(255, 255, 255, 0.08);
+  --glass-border: rgba(255, 255, 255, 0.16);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  background:
+    radial-gradient(circle at top, rgba(83, 240, 255, 0.12), transparent 55%),
+    radial-gradient(
+      circle at 20% 20%,
+      rgba(255, 79, 216, 0.16),
+      transparent 45%
+    ),
+    linear-gradient(160deg, var(--bg-deep), var(--bg-mid) 50%, var(--bg-bright));
+  color: #fff;
+  min-height: 100vh;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+.font-display {
+  font-family: "Krona One", "Space Grotesk", system-ui, sans-serif;
+}
